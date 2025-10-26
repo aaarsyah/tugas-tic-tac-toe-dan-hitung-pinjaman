@@ -1,0 +1,57 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #006064;
+}
+
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 2px solid #0097a7;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00796b;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.cell:hover {
+  background-color: #b2ebf2;
+  transform: scale(1.05);
+}
+
+#reset-btn {
+  margin-top: 25px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #0097a7;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#reset-btn:hover {
+  background-color: #00796b;
+}
